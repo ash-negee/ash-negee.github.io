@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://ashu-frontend-portfolio.ashunegi018.chatgpt.site'),
   title: 'Ashu — Frontend Developer',
   description:
     'Frontend developer building responsive React and TypeScript interfaces.',
@@ -24,13 +25,17 @@ export const metadata: Metadata = {
     'Remote Frontend Developer',
   ],
   authors: [{ name: 'Ashu' }],
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
     type: 'website',
+    url: 'https://ashu-frontend-portfolio.ashunegi018.chatgpt.site',
     title: 'Ashu — Frontend Developer',
     description: 'Interfaces that hold up at every width.',
     images: [
       {
-        url: '/og.png',
+        url: 'https://ashu-frontend-portfolio.ashunegi018.chatgpt.site/og.png',
         width: 1200,
         height: 630,
         alt: 'Ashu — Frontend Developer',
@@ -41,7 +46,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Ashu — Frontend Developer',
     description: 'Interfaces that hold up at every width.',
-    images: ['/og.png'],
+    images: ['https://ashu-frontend-portfolio.ashunegi018.chatgpt.site/og.png'],
   },
   robots: {
     index: true,

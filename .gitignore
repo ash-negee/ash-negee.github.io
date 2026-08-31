@@ -11,10 +11,10 @@
 # testing
 /coverage
 
-# next.js
+# build caches
+/.vite/
 /.next/
 /.vinext/
-/out/
 
 # misc
 .DS_Store

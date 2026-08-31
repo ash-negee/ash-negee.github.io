@@ -94,7 +94,7 @@ export default function App() {
             1440
           </div>
           <div className="portrait-frame">
-            <img src="/ashu-profile.jpeg" alt="Ashu" />
+            <img src="/ashu-profile.webp" alt="Ashu" />
           </div>
           <div className="portrait-note" aria-hidden="true">
             <span>viewport</span>

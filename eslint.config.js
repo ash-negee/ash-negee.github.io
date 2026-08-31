@@ -3,7 +3,7 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 import globals from 'globals';
 
 export default defineConfig([
-  globalIgnores(['dist/**', '.wrangler/**']),
+  globalIgnores(['dist/**']),
   {
     files: ['**/*.{js,jsx}'],
     extends: [js.configs.recommended],
@@ -14,18 +14,6 @@ export default defineConfig([
         ecmaFeatures: { jsx: true },
         sourceType: 'module',
       },
-    },
-  },
-  {
-    files: ['src/worker.js'],
-    languageOptions: {
-      globals: globals.worker,
-    },
-  },
-  {
-    files: ['eslint.config.js', 'vite.config.js'],
-    languageOptions: {
-      globals: globals.node,
     },
   },
 ]);
